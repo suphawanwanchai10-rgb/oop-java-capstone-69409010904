@@ -1,0 +1,11 @@
+[2026-12-14 19:51:23] Order: ORD-2026-001 | Payment: CashPayment (PAY-003)
+  - [B002] Iced Latte (Coffee) : 70.00 บาท
+  - [B004] Hot Matcha (Tea) : 60.00 บาท
+  - [K001] Croissant (Bakery) : 75.00 บาท
+  Subtotal: 205.00 บาท | Paid: 184.50 บาท
+----------------------------------------------------
+[2026-12-14 19:51:23] Order: ORD-2026-002 | Payment: PromptPay QR (PAY-004)
+  - [B001] Espresso (Coffee) : 60.00 บาท
+  - [K003] Blueberry Muffin (Bakery) : 70.00 บาท
+  Subtotal: 130.00 บาท | Paid: 110.00 บาท
+----------------------------------------------------
