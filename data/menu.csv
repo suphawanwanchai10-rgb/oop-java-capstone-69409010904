@@ -1,0 +1,7 @@
+BEVERAGE,B001,Espresso,60.0,Coffee,100,false
+BEVERAGE,B002,Iced Latte,65.0,Coffee,50,true
+BEVERAGE,B003,Green Tea,55.0,Tea,50,true
+BEVERAGE,B004,Hot Matcha,60.0,Tea,0,false
+BAKERY,K001,Croissant,75.0,Bakery,true
+BAKERY,K002,Chocolate Brownie,85.0,Bakery,false
+BAKERY,K003,Blueberry Muffin,70.0,Bakery,true
